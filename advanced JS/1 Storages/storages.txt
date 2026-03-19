@@ -1,0 +1,17 @@
+---------------------------------------------------------------------------------------------
+| Feature                       | LocalStorage  | SessionStorage  | Cookies                 |
+| ----------------------------- | ------------  | --------------  | --------------------    |
+
+| Data persists after refresh   | ✅ Yes        | ✅ Yes          | ✅ Yes                |
+| Data persists after tab close | ✅ Yes        | ❌ No           | ✅ Yes (until expiry) |
+| Data shared between tabs      | ✅ Yes        | ❌ No           | ✅ Yes                |
+| Sent automatically to server  | ❌ No         | ❌ No           | ✅ Yes                |
+
+| Storage size limit            | ~5–10 MB       | ~5 MB           | ~4 KB                  |
+---------------------------------------------------------------------------------------------
+
+
+LocalStorage → Long-term client storage.
+SessionStorage → Data exists only for that browser tab session.
+Cookies → Small data stored in browser and automatically sent with HTTP requests
+
